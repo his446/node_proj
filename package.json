@@ -1,0 +1,31 @@
+{
+  "name": "node_proj",
+  "version": "1.0.0",
+  "description": "Node tut",
+  "keywords": [
+    "node",
+    "tut"
+  ],
+  "homepage": "https://github.com/his446/node_proj#readme",
+  "bugs": {
+    "url": "https://github.com/his446/node_proj/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/his446/node_proj.git"
+  },
+  "license": "ISC",
+  "author": "his",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.20.1",
+    "nodemon": "^3.1.11"
+  }
+}
